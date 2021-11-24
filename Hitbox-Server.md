@@ -18,3 +18,4 @@ The solution to the above problems can be creating a sidecar application that wi
 * easy installation and setup for basic cases
 * incredible customization options for specific load profiles (stale cache mechanics, cache locks for dogpile effect preventions)
 * great support for standalone and for distributed applications
+* offload cache (how to describe it?)
