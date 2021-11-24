@@ -1,4 +1,4 @@
-**HitboxServer is a caching reverse proxy for HTTP.**
+**Hitbox Server is a caching reverse proxy for HTTP.**
 
 ## Prerequisites
 Adding the caching layer to the project causes a number of problems:
@@ -12,5 +12,6 @@ The solution to the above problems can be creating a sidecar application that wi
 * It is possible to put Hitbox Server between users and application (one of the most usual cases) and cache the answer to user's requests
 * You can put Hitbox Server between the application and a third-party service or database and thus cache hits from the application
 
-List of features:
-* 
+List of desired features:
+* use a lot of databases as a backend (Redis, Tarantool, Memcached ...)
+* store cache on disk (be persistent)
