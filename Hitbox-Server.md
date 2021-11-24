@@ -13,5 +13,8 @@ The solution to the above problems can be creating a sidecar application that wi
 * You can put Hitbox Server between the application and a third-party service or database and thus cache hits from the application
 
 List of desired features:
-* to have integrations with most popular databases and be able to use any as a cache storage
+* integration with most popular databases and the ability to use any of them as a cache storage
 * store cache on disk (be persistent)
+* easy installation and setup for basic cases
+* incredible customization options for specific load profiles (stale cache mechanics, cache locks for dogpile effect preventions)
+* great support for standalone and for distributed applications
