@@ -12,7 +12,7 @@ The solution to the above problems can be creating a sidecar application that wi
 * It is possible to put Hitbox Server between users and application (one of the most usual cases) and cache the answer to user's requests
 * You can put Hitbox Server between the application and a third-party service or database and thus cache hits from the application
 
-List of desired features:
+## List of desired features
 * integration with most popular databases and the ability to use any of them as a cache storage
 * store cache on disk (be persistent)
 * easy installation and setup for basic cases
