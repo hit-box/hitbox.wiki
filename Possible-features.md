@@ -32,6 +32,7 @@
     7. :m: Metrics (Collector agnostic)
     8. :m: logs (tokio-tracing level debugging)
         1. :fire: opentelemetry
+        2. :hourglass: tracing
     9. Rate limiting (bucket, sliding window, throttling, distributed)
     10. Authorization support
     11. Cluster mode admin panel (k8s orchestration maybe)
