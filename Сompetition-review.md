@@ -3,6 +3,6 @@
 | Edition                        | Enterprise | Community | ? | Community | Community | Community |
 | In-memory storage              | + | + | ? | - | + | ? |
 | Distributed DB                 | - | - | ? | Couchbase | - | ? |
-| Can be persistent              | 1 |
-| Support                        | 1 |
-| Сonfiguration complexity (0-5) | 1 |
+| Can be persistent              | - | + | ? | + | - | ? |
+| Support                        | + | + | + | - | + | + |
+| Сonfiguration complexity (0-5) | 1 | 3 | 100 | 1 | 2 | 2 |
