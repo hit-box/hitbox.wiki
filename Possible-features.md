@@ -15,11 +15,11 @@
     14. :hourglass: Per application configuration (Based on HTTP host or Endpoints)
     15. :fire: Specification first (OpenAPI based configuration)
 2. Backends
-    1. In-memory
-        1. Eviction policies
-        2. Configurable size of in-memory storage
-    2. Distributed
-    3. Persistent
+    1. :fire: In-memory
+        1. :fire: Eviction policies
+        2. :fire: Configurable size of in-memory storage
+    2. :m: Distributed
+    3. :hourglass: Persistent
 3. Functionality
     1. Upstream balancing
     2. Locks
@@ -38,7 +38,9 @@
 4. Protocols
     1. HTTP(S)
     2. gRPC
-5. User guide with common use-cases (Described on configuration presets)
+5. Documentation
+    1. User guide with common use-cases (Described on configuration presets)
+    2. Deployment examples
 6. Cache key generation
     1. Headers
     2. Query params
