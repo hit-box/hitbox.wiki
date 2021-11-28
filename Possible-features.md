@@ -12,6 +12,7 @@
     11. Priority of endpoint/group configurations
     12. Upstream balancing
     13. Configuration of invalidation relation between Endpoints
+    14. Per application configuration (Based on HTTP host or Endpoints)
 2. Backends
     1. In-memory
         1. Eviction policies
