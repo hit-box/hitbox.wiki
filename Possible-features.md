@@ -1,16 +1,16 @@
 1. Configuration
-    1. :fire: Declarative configuration 
+    1. :m: Declarative configuration 
     2. :fire: Endpoint configuration inheritance
     3. :fire: Endpoint configuration overload
     4. :hourglass: Set of predefined configuration profiles aka presets (base on load profile)
-    5. :fire: Custom rules for URL declaration (simpler in compare to REGEXP for example: '/clusters/{cluster_id:i32}/comments/')
+    5. :m: Custom rules for URL declaration (simpler in compare to REGEXP for example: '/clusters/{cluster_id:i32}/comments/')
     6. :hourglass: Configuration groups (Common describing rules for multiple endpoints)
-    7. :fire: On-fly configuration changing (Based on some API without restarting)
-    8. :fire: Configuration validation
-    9. Admin panel (Configuration editor (UI may bet based on API) and metrics)
-    10. Cache policy for all requests that didn't match on any Endpoint/Group configuration
-    11. Priority of endpoint/group configurations
-    12. Upstream balancing
+    7. :m: On-fly configuration changing (Based on some API without restarting)
+    8. :m: Configuration validation
+    9. :hourglass: Admin panel (Configuration editor (UI may bet based on API) and metrics)
+    10. :m: Cache policy for all requests that didn't match on any Endpoint/Group configuration
+    11. :hourglass: Priority of endpoint/group configurations
+    12. :hourglass: Upstream balancing
     13. Configuration of invalidation relation between Endpoints
     14. Per application configuration (Based on HTTP host or Endpoints)
 2. Backends
@@ -28,6 +28,7 @@
     4. Cache invalidation based on Endpoints event. (Changing some data by another endpoint)
     5. Offload (Request storage with a re-sending request to upstream and cache invalidation based on response)
     6. TTL prediction algorithm
+    7. Metrics (Collector agnostic)
 4. Protocols
     1. HTTP(S)
     2. gRPC
