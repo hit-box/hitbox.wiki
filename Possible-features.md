@@ -33,7 +33,7 @@
     8. :m: logs (tokio-tracing level debugging)
         1. :fire: opentelemetry
         2. :hourglass: tracing
-    9. Rate limiting (bucket, sliding window, throttling, distributed)
+    9. :hourglass: Rate limiting (bucket, sliding window, throttling, distributed) (research)
     10. Authorization support
     11. Cluster mode admin panel (k8s orchestration maybe)
     12. Inner OpenAPI
