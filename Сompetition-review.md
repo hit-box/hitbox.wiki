@@ -6,6 +6,8 @@
 | Can be persistent              | - | + | + | + | - | - |
 | Support                        | + | + | + | - | + | + |
 | Сonfiguration complexity (0-5) | 1 | 3 | 4 | 1 | 2 | 1 |
+| Dogpile effect prevention | ? | ? | ? | ? | ? | ? |
+| Stale cache | ? | ? | ? | ? | ? | ? |
 
 1. There is an enterprise version
 2. "This extension is work-in-progress. Functionality is incomplete and it is not intended for production use." [source](https://www.envoyproxy.io/docs/envoy/latest/api-v3/extensions/filters/http/cache/v3/cache.proto.html?highlight=cache)
