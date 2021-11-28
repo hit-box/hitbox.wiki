@@ -11,9 +11,9 @@
     10. :m: Cache policy for all requests that didn't match on any Endpoint/Group configuration
     11. :hourglass: Priority of endpoint/group configurations
     12. :hourglass: Upstream balancing
-    13. Configuration of invalidation relation between Endpoints
-    14. Per application configuration (Based on HTTP host or Endpoints)
-    15. Specification first (OpenAPI based configuration)
+    13. :hourglass: Configuration of invalidation relation between Endpoints
+    14. :hourglass: Per application configuration (Based on HTTP host or Endpoints)
+    15. :fire: Specification first (OpenAPI based configuration)
 2. Backends
     1. In-memory
         1. Eviction policies
@@ -45,3 +45,6 @@
     3. Method
     4. Payload (Something like jq)
     5. Path
+7. Distribution
+    1. :m: Docker
+    2. :hourglass: Packages for all OS
