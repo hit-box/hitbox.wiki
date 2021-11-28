@@ -1,4 +1,4 @@
-#MVP
+# MVP
 1. Configuration
     1. :m: Declarative configuration 
     5. :m: Custom rules for URL declaration (simpler in compare to REGEXP for example: '/clusters/{cluster_id:i32}/comments/')
@@ -23,7 +23,7 @@
 7. Distribution
     1. :m: Docker
 
-# Relese 1.0
+# Release 1.0
 1. Configuration
     1. :m: Declarative configuration 
     2. :fire: Endpoint configuration inheritance
@@ -39,10 +39,10 @@
         2. :fire: Configurable size of in-memory storage
     2. :m: Distributed
 3. Functionality
-    2. Locks
+    1. Locks
         1. :fire: Distributed locks
         2. :m: Instance local
-    3. :m: Stale cache
+    2. :m: Stale cache
     4. :fire: Cache invalidation based on Endpoints event. (Changing some data by another endpoint)
     7. :m: Metrics (Collector agnostic)
     8. :m: logs (tokio-tracing level debugging)
