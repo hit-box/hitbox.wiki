@@ -27,6 +27,8 @@
     4. Cache invalidation based on Evndpoints event. (Changing some data by another endpoint)
     5. Offload (Request storage with re-sending request to upstream and cache invalidation based on response)
 4. Protocols
+    1. HTTP
+    2. gRPC
 5. User guide with common use-cases (Described on configuration presets)
 6. Cache key generation
     1. Headers
