@@ -11,11 +11,23 @@
     10. Cache policy for all requests that didn't match on any Endpoint/Group configuration
     11. Priority of endpoint/group configurations
     12. Upstream balancing
+    13. Configuration of invalidation relation between Endpoints
 2. Backends
+    1. In-memory
+        1. Eviction policies
+        2. Configurable size of in-memory storage
+    2. Distributed
+    3. Persistent
 3. Functionality
     1. Upstream balancing
+    2. Locks
+        1. Distributed locks
+        2. Instance local
+    3. Stale cache
+    4. Cache invalidation based on Evndpoints event. (Changing some data by another endpoint)
+    5. Offload (Request storage with re-sending request to upstream and cache invalidation based on response)
 4. Protocols
-5. User guide with common usecases (Described on configuration presets)
+5. User guide with common use-cases (Described on configuration presets)
 6. Cache key generation
     1. Headers
     2. Query params
