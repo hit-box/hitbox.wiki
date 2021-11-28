@@ -27,15 +27,17 @@
         2. :m: Instance local
     3. :m: Stale cache
     4. :fire: Cache invalidation based on Endpoints event. (Changing some data by another endpoint)
-    5. Offload (Request storage with a re-sending request to upstream and cache invalidation based on response)
-    6. TTL prediction algorithm
-    7. Metrics (Collector agnostic)
-    8. logs/tracing/opentelemetry
+    5. :hourglass: Offload (Request storage with a re-sending request to upstream and cache invalidation based on response)
+    6. :hourglass: TTL prediction algorithm
+    7. :m: Metrics (Collector agnostic)
+    8. :m: logs (tokio-tracing level debugging)
+        1. :fire: opentelemetry
     9. Rate limiting (bucket, sliding window, throttling, distributed)
     10. Authorization support
     11. Cluster mode admin panel (k8s orchestration maybe)
     12. Inner OpenAPI
     13. On-load cache invalidation (Cache invalidation by application version or by OpenAPI changes)
+    14. :fire: API based cache invalidation
 4. Protocols
     1. HTTP(S)
     2. gRPC
