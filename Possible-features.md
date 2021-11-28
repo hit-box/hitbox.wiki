@@ -13,6 +13,7 @@
     12. :hourglass: Upstream balancing
     13. Configuration of invalidation relation between Endpoints
     14. Per application configuration (Based on HTTP host or Endpoints)
+    15. Specification first (OpenAPI based configuration)
 2. Backends
     1. In-memory
         1. Eviction policies
@@ -29,6 +30,10 @@
     5. Offload (Request storage with a re-sending request to upstream and cache invalidation based on response)
     6. TTL prediction algorithm
     7. Metrics (Collector agnostic)
+    8. logs/tracing/opentelemetry
+    9. Rate limiting (bucket, sliding window, throttling, distributed)
+    10. Authorization support
+    11. Cluster mode admin panel
 4. Protocols
     1. HTTP(S)
     2. gRPC
