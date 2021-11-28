@@ -20,3 +20,11 @@ The solution to the above problems can be creating a sidecar application that wi
 * incredible customization options for specific load profiles (stale cache mechanics, cache locks for dogpile effect preventions)
 * great support for standalone and for distributed applications
 * offload cache (how to describe it?)
+
+## Competitors
+* https://varnish-cache.org/
+* https://github.com/Trendyol/sidecache
+* https://doc.traefik.io/traefik-enterprise/middlewares/http-cache/
+* https://www.krakend.io/docs/backends/caching/
+* https://www.envoyproxy.io/docs/envoy/latest/start/sandboxes/cache
+* https://www.haproxy.com/blog/accelerate-your-apis-by-using-the-haproxy-cache/
