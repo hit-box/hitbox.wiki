@@ -24,8 +24,8 @@
         1. Distributed locks
         2. Instance local
     3. Stale cache
-    4. Cache invalidation based on Evndpoints event. (Changing some data by another endpoint)
-    5. Offload (Request storage with re-sending request to upstream and cache invalidation based on response)
+    4. Cache invalidation based on Endpoints event. (Changing some data by another endpoint)
+    5. Offload (Request storage with a re-sending request to upstream and cache invalidation based on response)
 4. Protocols
     1. HTTP(S)
     2. gRPC
