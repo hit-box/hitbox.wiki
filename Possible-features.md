@@ -33,7 +33,7 @@
     8. logs/tracing/opentelemetry
     9. Rate limiting (bucket, sliding window, throttling, distributed)
     10. Authorization support
-    11. Cluster mode admin panel
+    11. Cluster mode admin panel (k8s orchestration maybe)
 4. Protocols
     1. HTTP(S)
     2. gRPC
