@@ -34,23 +34,23 @@
         1. :fire: opentelemetry
         2. :hourglass: tracing
     9. :hourglass: Rate limiting (bucket, sliding window, throttling, distributed) (research)
-    10. Authorization support
-    11. Cluster mode admin panel (k8s orchestration maybe)
-    12. Inner OpenAPI
-    13. On-load cache invalidation (Cache invalidation by application version or by OpenAPI changes)
+    10. :hourglass: Authorization support
+    11. :hourglass: Cluster mode admin panel (k8s orchestration maybe)
+    12. :hourglass: Inner OpenAPI
+    13. :hourglass: On-load cache invalidation (Cache invalidation by application version or by OpenAPI changes)
     14. :fire: API based cache invalidation
 4. Protocols
-    1. HTTP(S)
-    2. gRPC
+    1. :m: HTTP(S)
+    2. :fire: gRPC
 5. Documentation
-    1. User guide with common use-cases (Described on configuration presets)
-    2. Deployment examples
+    1. :fire: User guide with common use-cases (Described on configuration presets)
+    2. :hourglass: Deployment examples
 6. Cache key generation
-    1. Headers
-    2. Query params
-    3. Method
-    4. Payload (Something like jq)
-    5. Path
+    1. :m: Headers
+    2. :m: Query params
+    3. :m: Method
+    4. :fire: Payload (Something like jq)
+    5. :m: Path
 7. Distribution
     1. :m: Docker
     2. :hourglass: Packages for all OS
