@@ -3,6 +3,6 @@
 | Edition                        | Enterprise | Community | Community | Community | Community | Community |
 | In-memory storage              | + | + | + | - | + | ? |
 | Distributed DB                 | - | + (with [module](https://www.nginx.com/resources/wiki/modules/redis/)) | - | Couchbase | - | ? |
-| Can be persistent              | - | + | ? | + | - | ? |
+| Can be persistent              | - | + | + | + | - | ? |
 | Support                        | + | + | + | - | + | + |
-| Сonfiguration complexity (0-5) | 1 | 3 | 100 | 1 | 2 | 2 |
+| Сonfiguration complexity (0-5) | 1 | 3 | 4 | 1 | 2 | 2 |
