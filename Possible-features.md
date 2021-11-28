@@ -21,12 +21,12 @@
     2. :m: Distributed
     3. :hourglass: Persistent
 3. Functionality
-    1. Upstream balancing
+    1. :hourglass: Upstream balancing
     2. Locks
-        1. Distributed locks
-        2. Instance local
-    3. Stale cache
-    4. Cache invalidation based on Endpoints event. (Changing some data by another endpoint)
+        1. :fire: Distributed locks
+        2. :m: Instance local
+    3. :m: Stale cache
+    4. :fire: Cache invalidation based on Endpoints event. (Changing some data by another endpoint)
     5. Offload (Request storage with a re-sending request to upstream and cache invalidation based on response)
     6. TTL prediction algorithm
     7. Metrics (Collector agnostic)
@@ -35,6 +35,7 @@
     10. Authorization support
     11. Cluster mode admin panel (k8s orchestration maybe)
     12. Inner OpenAPI
+    13. On-load cache invalidation (Cache invalidation by application version or by OpenAPI changes)
 4. Protocols
     1. HTTP(S)
     2. gRPC
