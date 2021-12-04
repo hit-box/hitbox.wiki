@@ -9,7 +9,7 @@
     1. :m: Distributed
 3. Functionality
     1. Locks
-        1. :m: Instance local
+        1. :m: Instance locks
     2. :m: Stale cache
     7. :m: Metrics (Collector agnostic)
     8. :m: logs (tokio-tracing level debugging)
