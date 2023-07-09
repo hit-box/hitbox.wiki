@@ -14,7 +14,7 @@
     7. :m: Metrics (Collector agnostic)
     8. :m: logs (tokio-tracing level debugging)
 4. Protocols
-    1. :m: HTTP(S)
+    1. :m: HTTP(S) [issue](https://github.com/hit-box/hitbox/issues/25)
 6. Cache key generation
     1. :m: Headers
     2. :m: Query params
